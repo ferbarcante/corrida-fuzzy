@@ -22,7 +22,7 @@ Para executar este projeto, você precisará do **Python 3.8+** e das seguintes 
 ```bash
 pip install pygame pygad scikit-fuzzy numpy
 ```
- 🚀 Como Executar
+ ## 🚀 Como Executar
 
 1. Clone este repositório ou baixe os arquivos.
 2. Navegue até a pasta do projeto no terminal.
